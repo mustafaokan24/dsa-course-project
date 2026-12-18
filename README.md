@@ -6,6 +6,10 @@ DSA 210 Course Project by Mustafa Okan 34393
 
 After my knee surgery on January 17, 2026, did my average daily step count and the regularity of my walking return to their pre-surgery levels at the same time?
 
+## Exploratory hypothesis
+
+My average daily step count will meet its return criterion earlier than my walking regularity.
+
 ## Timeline
 
 I was diagnosed with a meniscus tear in April 2025 and had knee surgery on January 17, 2026. The analysis marks the diagnosis month and the surgery date. The pre-surgery period includes months after the diagnosis.
