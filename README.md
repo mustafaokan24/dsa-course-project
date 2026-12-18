@@ -2,22 +2,20 @@
 
 DSA 210 Course Project by Mustafa Okan 34393
 
+At the project's 90% step-volume threshold, my recorded step volume first met its return criterion eight weeks before my walking regularity did. When the step-volume threshold was raised to 95%, both measures first met their criteria in the same week.
+
 ## Research question
 
 After my knee surgery on January 17, 2026, did my average daily step count and the regularity of my walking return to their pre-surgery levels at the same time?
 
 ## Exploratory hypothesis
 
-- **H₁:** After surgery, my average daily step count first meets its return criterion earlier than my walking regularity does.
-- **H₀:** After surgery, my average daily step count first meets its return criterion in the same week as, or later than, my walking regularity does.
+- **H₁.** After surgery, my average daily step count first meets its return criterion earlier than my walking regularity does.
+- **H₀.** After surgery, my average daily step count first meets its return criterion in the same week as, or later than, my walking regularity does.
 
-## Timeline
+## Timeline and data
 
-I was diagnosed with a meniscus tear in April 2025 and had knee surgery on January 17, 2026. The pre-surgery period includes months after the diagnosis, so the reference period represents my activity before surgery.
-
-## Personal data
-
-I use step records from my Apple Health export. Every day in the study period has at least one iPhone step record.
+I was diagnosed with a meniscus tear in April 2025 and had knee surgery on January 17, 2026. The reference period describes my recorded activity before surgery and falls after the diagnosis.
 
 | Period | Dates | Days with an iPhone step record |
 | --- | --- | ---: |
@@ -25,32 +23,29 @@ I use step records from my Apple Health export. Every day in the study period ha
 | Surgery day | January 17, 2026 | 1 |
 | After surgery | January 18 – December 17, 2026 | 334 |
 
-Apple Watch records appear alongside iPhone records on 104 days. The analysis uses iPhone records to avoid counting activity recorded by both devices. The phone may miss steps when I do not carry it.
+The study uses iPhone step records from Apple Health. Apple Watch records coincide with iPhone records on 104 days and are excluded from the analysis to avoid double-counting. A day with an iPhone record can still have gaps if I did not carry the phone.
 
-## Analysis
+## Method
 
-1. Extract iPhone step records, remove exact duplicates, and check partially overlapping intervals before calculating daily totals.
-2. Compare weekly average daily steps and the number of low-step days per week. Use the weekly interquartile range (IQR) as an additional measure of day-to-day variability.
-3. Highlight the first eight weeks after surgery. Compare matching months from March through November in 2025 and 2026 to reduce seasonal differences.
-
-## Definition of return
-
-The reference period is the last eight complete weeks before surgery, from November 22, 2025 through January 16, 2026. A low-step day is a day when my step count falls below the 25th percentile of daily steps during that reference period.
-
-- **Step volume:** The first two consecutive complete weeks after surgery in which each week's daily step average reaches at least 90% of the median weekly daily average in the reference period.
-- **Walking regularity:** The first two consecutive complete weeks after surgery in which each week's low-step day count is at or below the median weekly count in the reference period.
-
-The return date for each measure is the start of its first qualifying pair of weeks. The surgery day is kept separate.
+- Use Saturday–Friday weeks for both periods. The reference period consists of the eight complete weeks from November 22, 2025 through January 16, 2026. The first complete week after surgery begins January 24. Keep January 17–23 separate from the weekly return calculation.
+- Group records by local date, remove exact duplicates with the same start time, end time, and step count, and check for overlapping intervals. Allocate steps from intervals that cross midnight in proportion to the time on each day. The overlapping iPhone intervals identified in the audit occur on December 8, after the first qualifying periods for both measures.
+- Define a low-step day as a day below the 25th percentile of the reference daily step totals, approximately 5,859 steps. The median reference week had 1.5 low-step days, so a qualifying week has at most one.
+- The reference for step volume is the median of the eight reference weekly daily averages, approximately 8,165 steps per day. The primary threshold is 90% of that value, approximately 7,349 steps per day.
+- For each measure, find its first pair of consecutive complete weeks in which both weeks meet the criterion. Report the first day of that pair as the return date. Plot weekly step averages and low-step day counts, with the IQR of daily steps as a secondary measure of variability. Use matching months from March through November to check for seasonal differences.
 
 ## Preliminary results
 
 | Measure | First qualifying two-week period |
 | --- | --- |
-| Step volume | March 1–14, 2026 |
-| Walking regularity | April 26–May 9, 2026 |
+| Step volume at the 90% threshold | February 28–March 13, 2026 |
+| Walking regularity | April 25–May 8, 2026 |
 
-**The preliminary results support H₁.** Average daily step count met its return criterion eight weeks before walking regularity did. Under the definitions used in this project, my step volume approached its pre-surgery level before my walking became as regular as it had been in the reference period.
+The observed dates are consistent with H₁ at the 90% threshold. The eight-week gap also appears at 85%. At 95% and 100%, the two measures first qualify in the same two-week period. Whether an eight-week lead is observed therefore depends on how closely the step average must approach the reference level.
 
-## Scope
+## Limitations
 
-This analysis describes my recorded walking activity. The repository will contain analysis code and aggregated step data. The original Apple Health export stays private.
+This is a descriptive analysis of one person's recorded activity. The phone may miss steps, the reference period follows the diagnosis, and the first qualifying pair of weeks does not establish that the criteria were met in every later week. The date comparison does not provide a formal significance test.
+
+## Repository contents
+
+The project will include Python scripts, aggregated step data, and figures. The original Apple Health export stays private.
