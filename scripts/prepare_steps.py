@@ -9,8 +9,9 @@ from zipfile import BadZipFile, ZipFile
 from zoneinfo import ZoneInfo
 
 
-STUDY_START = date(2025, 2, 17)
-STUDY_END = date(2026, 12, 17)
+STUDY_START = date(2025, 2, 14)
+STUDY_END = date(2026, 12, 14)
+SURGERY_DAY = date(2026, 1, 14)
 LOCAL_TIME = ZoneInfo("Europe/Istanbul")
 STEP_TYPE = "HKQuantityTypeIdentifierStepCount"
 IPHONE_MODEL = re.compile(r"\bmodel:\s*iPhone\b")
